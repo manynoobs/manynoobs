@@ -58,10 +58,11 @@
   <g transform="translate(64, 78)">
     <text x="0" y="0" fill="#71717A" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.2">HONG KONG  ·  SOFTWARE ENGINEER</text>
     <text x="0" y="64" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif" font-size="56" font-weight="600" letter-spacing="-1.5">Raymond</text>
-    <text x="0" y="106" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="400">Building compression libraries, macOS systems primitives, AI agent tooling, and geospatial pipelines.</text>
+    <text x="0" y="102" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="400">Compression libraries, macOS systems primitives,</text>
+    <text x="0" y="128" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="400">AI agent tooling, and Hong Kong open-data pipelines.</text>
 
     <!-- Minimal technical stack tags -->
-    <g transform="translate(0, 140)">
+    <g transform="translate(0, 156)">
       <rect x="0" y="0" width="94" height="28" rx="6" fill="#141417" stroke="#27272A" stroke-width="1"/>
       <text x="47" y="18" text-anchor="middle" fill="#D4D4D8" font-family="'SF Mono', ui-monospace, monospace" font-size="12">TypeScript</text>
 

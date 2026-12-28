@@ -31,10 +31,7 @@ I build developer infrastructure, desktop systems libraries, and data-intensive 
 | :--- | :--- | :--- |
 | [**agent-status-board**](https://github.com/manynoobs/agent-status-board) | Python | Zero-LLM terminal dashboard & JSON aggregator for monitoring concurrent coding-agent sessions with mtime caching. |
 | [**agent-memory-recall**](https://github.com/manynoobs/agent-memory-recall) | Python | File-first Markdown frontmatter indexing and fuzzy keyword recall CLI for coding agents without vector-DB overhead. |
-| [**prompt-card-eval**](https://github.com/manynoobs/prompt-card-eval) | Python | Blind A/B evaluation harness for measuring whether system-prompt changes actually improve output quality. |
-| [**llm-cli-router**](https://github.com/manynoobs/llm-cli-router) | Python | Minimal stdin/stdout multi-provider CLI router with quota-exhaustion fallback (exit code 75) and 7-day token accounting. |
 | [**macos-awake-guard**](https://github.com/manynoobs/macos-awake-guard) | Python | Prevents macOS `launchd` background jobs from failing during dark-wake cycles by gating on wake state, network readiness, and `caffeinate`. |
-| [**agent-system-map**](https://github.com/manynoobs/agent-system-map) | Python · HTML | Generates an interactive dark-mode architecture map from a declarative registry of local scripts, hooks, and scheduled jobs. |
 
 ---
 
@@ -45,7 +42,6 @@ I build developer infrastructure, desktop systems libraries, and data-intensive 
 | [**hk-address-normalizer**](https://github.com/manynoobs/hk-address-normalizer) | Python | Bilingual Hong Kong street, building, floor (`G/F`, `M/F`), and shop-unit address parser and normalizer. |
 | [**hk-fehd-licence-kit**](https://github.com/manynoobs/hk-fehd-licence-kit) | Python | Parses Hong Kong FEHD food-business licence snapshots and reconstructs shop survival and lifespan timelines. |
 | [**hk-spatial-scraper**](https://github.com/manynoobs/hk-spatial-scraper) | Python | Modular client for Hong Kong public geospatial APIs (CSDI, GeoInfo/iGeoCom, OpenStreetMap) with GeoJSON normalization. |
-| [**hk-commercial-rent-index**](https://github.com/manynoobs/hk-commercial-rent-index) | Python | Normalizes Hong Kong retail rental listings and government RVD reference indices into structured JSON/CSV. |
 
 ---
 
